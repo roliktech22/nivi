@@ -1,0 +1,4 @@
+# Backups hold your personal expenses. Never upload them.
+nivi-backup-*.json
+my-budget-*.json
+.claude/
